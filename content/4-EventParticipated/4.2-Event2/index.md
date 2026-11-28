@@ -3,26 +3,17 @@ title: "Event 2 - AWS Cloud and AI Day Hanoi"
 date: 2026-09-29
 weight: 2
 chapter: false
-pre: "<b> 4.2 </b>"
+pre: "<b>4.2.</b>"
 ---
 
-# Event 2: AWS Cloud and AI Day Hanoi
+# AWS Cloud and AI Day Hanoi
 
 ## Event Information
 
-**Event Name:** AWS Cloud and AI Day Hanoi
-
-**Date:** September 29, 2026
-
-**Main event location:** Hanoi, Vietnam
-
-**My participation location:** 26th floor, AWS office in Ho Chi Minh City, at a viewing party.
-
-**My Role:** Viewing party attendee in Ho Chi Minh City.
-
----
-
-## Overview
+- **Event Name:** AWS Cloud and AI Day Hanoi
+- **Date:** Tuesday, September 29, 2026.
+- **Location:** 26th floor, AWS office in Ho Chi Minh City (viewing party; main event in Hanoi, Vietnam).
+- **Role:** Attendee (viewing party in Ho Chi Minh City).
 
 I joined a viewing party in Ho Chi Minh City to follow the sessions from AWS Cloud and AI Day Hanoi. The main event took place in Hanoi; this report describes my experience watching the sessions together with others in Ho Chi Minh City.
 
@@ -32,7 +23,7 @@ During the viewing party, I watched different technical sessions related to clou
 
 ---
 
-## Event Activities
+## Key Content & Takeaways
 
 Through the viewing party, I followed several technical presentations and discussions covering different topics:
 
@@ -42,8 +33,6 @@ The event introduced how large-scale systems are designed to achieve high availa
 
 Through this session, I gained a better understanding of how distributed systems handle large amounts of data while maintaining reliability and performance.
 
----
-
 ### 2. AI Agent and Modern AI Development
 
 A major topic of the event was the development of AI-native applications and AI agents.
@@ -51,8 +40,6 @@ A major topic of the event was the development of AI-native applications and AI 
 The speakers discussed the potential of AI agents in supporting software development, automation, and business processes. The session also highlighted important challenges when applying AI systems, such as controlling model outputs, maintaining quality, and ensuring human review in critical processes.
 
 I learned that building AI applications requires not only using AI models but also designing proper workflows, verification processes, and system architectures.
-
----
 
 ### 3. AI-Assisted Software Development
 
@@ -62,8 +49,6 @@ The speakers shared the importance of combining AI tools with traditional softwa
 
 This helped me understand that AI can improve development productivity, but developers still need strong technical knowledge and proper engineering processes.
 
----
-
 ### 4. Security and Cloud Operations
 
 Another important topic was cloud security and operational challenges.
@@ -71,8 +56,6 @@ Another important topic was cloud security and operational challenges.
 The sessions introduced security issues such as vulnerabilities in software systems, security testing methods, and the importance of monitoring and governance in cloud environments.
 
 I learned more about how organizations manage security risks through automated tools, security processes, and continuous improvement.
-
----
 
 ### 5. AWS and AI Solutions
 
@@ -82,25 +65,14 @@ The presentations showed how cloud platforms can support organizations in develo
 
 ---
 
-## Key Takeaways and Learning Outcomes
+## Lessons Learned & Personal Contribution
 
-After joining the AWS Cloud and AI Day Hanoi viewing party in Ho Chi Minh City, I gained several valuable insights:
+After watching the AWS Cloud and AI Day Hanoi viewing party sessions in Ho Chi Minh City, I noted several practical points:
 
-- Improved my understanding of cloud computing concepts and scalable system architecture.
-- Learned about current trends in AI development, especially AI agents and AI-native applications.
-- Understood the importance of combining AI tools with software engineering processes.
-- Learned more about security, monitoring, and operational challenges in modern cloud environments.
-- Developed a broader perspective on how AWS technologies are applied in real-world systems.
-
----
-
-## Reflection
-
-Joining the AWS Cloud and AI Day Hanoi viewing party in Ho Chi Minh City helped me connect theoretical knowledge with practical applications in the technology industry.
-
-The event not only provided technical knowledge but also changed my perspective on designing applications, modernizing systems, and improving collaboration between technology teams.
-
-Through this experience, I realized the importance of continuously learning new technologies, especially in cloud computing and artificial intelligence, to prepare for future software and AI development projects.
+- Understood more clearly why high-traffic systems rely on layered design and redundancy to stay reliable.
+- Learned how teams use AI agents in development workflows and why human review still matters for critical steps.
+- Picked up the idea of adding automated security checks early in development rather than waiting until deployment.
+- Saw concrete examples of combining multiple AWS services in a production workflow, which gave me useful context when planning our team's architecture and testing later on.
 
 ---
 

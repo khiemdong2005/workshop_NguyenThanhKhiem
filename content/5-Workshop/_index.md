@@ -14,7 +14,7 @@ Step-by-step hands-on guide to deploying **MediMind Clinical AI** on a **3-tier 
 - **Live Demo Video (YouTube):** https://www.youtube.com/watch?v=vF3kyvuShqo
 - **Source Repository (`main`):** https://github.com/MediMind-Clinical-AI/chatbot_medical
 
-## Workshop Roadmap (7 Chapters — FCAJ Standard)
+## Workshop Roadmap (8 Chapters — 7 FCAJ Core + Future Enhancements)
 
 | Chapter | Scope | Status |
 | :--- | :--- | :---: |
@@ -25,3 +25,4 @@ Step-by-step hands-on guide to deploying **MediMind Clinical AI** on a **3-tier 
 | **5.5** | [CloudWatch Operations, Cost Governance & Live Validation (5 steps)](5.5-Operations/) | ✅ Completed |
 | **5.6** | [Clean up AWS Resources (Runbook ready, deferred until after live defense)](5.6-Cleanup/) | ⏳ Pending |
 | **5.7** | [Live Product Proof (Production HTTPS & YouTube Demo Video)](5.7-Live-Demo/) | ✅ Completed |
+| **5.8** | [Future Enhancements (Features, Hybrid OCR & AWS Upgrades)](5.8-Future-Enhancements/) | ✅ Completed |

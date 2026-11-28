@@ -19,7 +19,7 @@ chapter: false
 
 &emsp; **Ngành:** Trí tuệ nhân tạo
 
-&emsp; **Lớp:** cbt_team
+&emsp; **Lớp:** CBT_TEAM
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Viet Nam
 

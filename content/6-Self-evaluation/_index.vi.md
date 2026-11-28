@@ -14,9 +14,9 @@ Tôi hoàn thành **3 bài blog chuyên môn** và tham gia **6 sự kiện** c�
 
 Tôi học ngành Trí tuệ nhân tạo tại Trường Đại học FPT. Trong kỳ thực tập, tôi dành thêm thời gian cho những nội dung ít được thực hành ở trường, như cách phân quyền với IAM và theo dõi chi phí AWS. Khi gặp một khái niệm mới, tôi thường đọc tài liệu trước rồi làm thử trong bài lab để hiểu nó được dùng ở đâu.
 
-Qua các bài lab, tôi thực hành tạo VPC, phân biệt subnet công khai và subnet riêng, rồi làm quen với cách lưu trữ dữ liệu trên Amazon S3. Khi tìm hiểu về RAG, tôi học cách đánh giá riêng kết quả truy xuất tài liệu và chất lượng câu trả lời.
+Qua các bài lab AWS, tôi rèn luyện từ các thao tác nền tảng về quản lý tài khoản, mạng và lưu trữ đến cách triển khai, theo dõi dịch vụ trên cloud, rồi từng bước áp dụng vào dự án thực tế cùng nhóm.
 
-Theo cổng điểm danh FCAJ, tôi đã hoàn thành **10 buổi làm việc tại văn phòng**.
+Theo cổng điểm danh FCAJ, tôi đã hoàn thành **10 buổi làm việc tại văn phòng**. Những buổi lên văn phòng cùng việc phối hợp với nhóm giúp tôi quen dần với môi trường công ty: đi đúng giờ, theo nội quy chung, tôn trọng mọi người và có trách nhiệm hơn với phần việc của mình. Tôi cũng tập trao đổi thẳng thắn và rõ ràng hơn khi báo cáo tiến độ, nói rõ mình đã thử đến đâu và đang vướng ở đâu để mentor hay các bạn dễ hỗ trợ.
 
 Dưới đây là phần tự đánh giá của tôi về kiến thức, kỹ năng và tác phong trong kỳ thực tập.
 
@@ -37,15 +37,19 @@ Dưới đây là phần tự đánh giá của tôi về kiến thức, kỹ n�
 
 ### Nhận xét bản thân
 
-Nhìn lại kỳ thực tập, tôi thấy mình chủ động hơn trong việc tìm tài liệu, thử lại khi gặp vướng mắc và ghi lại những gì đã học. Tôi cũng quen hơn với việc trao đổi, lắng nghe góp ý và điều chỉnh cách làm.
-
-Một thay đổi tôi thấy rõ là cách xử lý khi bài lab cho kết quả khác dự kiến. Tôi tập đối chiếu cấu hình với tài liệu và kiểm tra từng bước để xác định chỗ mình còn vướng. Khi cần góp ý, tôi cũng trình bày được cụ thể hơn mình đã thử gì và kết quả ra sao.
-
-Tôi vẫn cần đặt câu hỏi sớm hơn khi chưa rõ yêu cầu và chia thời gian đều hơn giữa học, thực hành và cập nhật nhật ký. Đây là hai thói quen tôi muốn cải thiện trong thời gian tới.
+* **Kiến thức chuyên môn:** Từ nền tảng ngành Trí tuệ nhân tạo ở trường, qua 11 tuần thực tập tôi đã nắm được các dịch vụ AWS hay dùng (IAM, VPC, EC2, S3, RDS, CloudFront, WAF, CloudWatch) và ghép được với phần AI/RAG để chạy hệ thống **MediMind Clinical AI**. Tuy vậy, phần tối ưu chi phí và vận hành hệ thống lớn hơn tôi vẫn cần học thêm nhiều.
+* **Khả năng tự học & nghiên cứu:** Khi gặp dịch vụ mới hoặc lỗi cấu hình lạ, tôi quen với việc đọc tài liệu chính thức (AWS Documentation, hướng dẫn Bedrock/RAG), tự dựng thử trong lab rồi ghi chú lại cho nhớ thay vì chỉ làm theo từng bước có sẵn.
+* **Tính chủ động trong công việc:** Tôi tự giác xem kỹ yêu cầu, tự kiểm tra lại kết quả sau mỗi bài lab hay mỗi phần của dự án, và chủ động tìm cách gỡ lỗi trước khi chờ người khác nhắc.
+* **Kỷ luật & tuân thủ quy định:** Tôi giữ thái độ tôn trọng mentor, đồng đội và tuân thủ nội quy tại văn phòng, tuy nhiên cách chia thời gian cá nhân giữa học, làm dự án và viết nhật ký đôi lúc vẫn chưa đều nên tôi đang tập sắp xếp giờ giấc và giữ tác phong gọn gàng, chuyên nghiệp hơn.
+* **Kỹ năng giao tiếp:** Tôi chịu khó lắng nghe góp ý từ mentor và các bạn trong nhóm để sửa bài, đồng thời biết mô tả lại mình đã thử cách nào khi hỏi. Điểm còn hạn chế là đôi khi tôi vẫn ngại hỏi sớm lúc mới thấy mơ hồ về yêu cầu.
+* **Làm việc nhóm (Teamwork):** Tôi phối hợp khá ổn với các bạn để ghép code, chỉnh giao diện, chuẩn bị tài liệu đề xuất và workshop; biết lắng nghe ý kiến chung và hỗ trợ qua lại khi đưa hệ thống lên chạy trên AWS.
+* **Năng lực giải quyết vấn đề:** Thay vì thử bừa khi bài lab hoặc web chạy sai ý muốn, tôi đã biết mở log xem lỗi và rà lại cấu hình từng bước (Docker, port, RAG, quyền IAM, kết nối AWS), nhưng khi có nhiều phương án cùng lúc tôi vẫn hay lưỡng lự và chốt hơi chậm.
+* **Đóng góp cho Workshop:** Tôi tham gia đủ **6 sự kiện**, viết **3 bài blog kỹ thuật**, và cùng nhóm làm phần code, kiểm thử, tài liệu cho **MediMind Clinical AI** lẫn báo cáo Workshop, dù biết vẫn còn nhiều phần nâng cao có thể làm kỹ hơn nếu có thêm thời gian.
 
 ### Cần cải thiện
 
-* **Quyết đoán hơn khi chọn ý tưởng và lên kế hoạch:** Chốt phương án nhanh và rõ ràng hơn trong lúc làm việc, tránh mất nhiều thời gian phân vân giữa các hướng thực hiện.
-* **Mạnh dạn chia sẻ ý kiến và chủ động kết nối với mentor:** Tự tin nêu quan điểm, đặt câu hỏi ngay khi còn thắc mắc và chủ động trao đổi với các mentor để nhận góp ý kịp thời.
-* **Phân bổ thời gian hợp lý:** Sắp xếp công việc đều đặn hơn giữa tìm hiểu kiến thức mới, làm dự án và cập nhật báo cáo để giữ tiến độ ổn định.
-* **Đào sâu thêm kiến thức Cloud & AI:** Tiếp tục rèn kỹ năng triển khai và kiểm thử toàn bộ luồng hệ thống sau khi đưa lên AWS để tự tin hơn với các bài toán quy mô lớn.
+* **Quyết đoán hơn khi chọn ý tưởng và lên kế hoạch:** Chốt phương án nhanh và dứt khoát hơn, tránh mất thời gian phân vân giữa các hướng làm.
+* **Mạnh dạn hỏi sớm khi chưa rõ:** Tự tin nêu ý kiến và hỏi mentor ngay khi bắt đầu thấy vướng thay vì tự loay hoay quá lâu.
+* **Chia thời gian đều hơn:** Sắp xếp lịch hợp lý giữa đọc kiến thức mới, làm dự án và cập nhật worklog để không bị dồn việc vào cuối tuần.
+* **Đào sâu thêm mảng triển khai & kiểm thử trên AWS:** Thực hành thêm việc debug và kiểm tra toàn bộ luồng sau deploy để tự tin hơn khi làm hệ thống nhiều người dùng.
+* **Phân chia đầu việc rõ theo từng vai trò (role):** Thống nhất sớm phần việc cho từng người theo đúng thế mạnh ngay từ đầu để cả nhóm phối hợp đều và vận hành dự án thuận lợi hơn.

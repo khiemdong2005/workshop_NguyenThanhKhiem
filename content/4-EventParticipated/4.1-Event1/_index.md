@@ -8,7 +8,12 @@ pre: "<b>4.1.</b>"
 
 # FCAJ Buildrathon Kickoff
 
-## Event Introduction
+## Event Information
+
+- **Event Name:** FCAJ Buildrathon Kickoff
+- **Date:** Saturday, September 26, 2026.
+- **Location:** 26th floor, AWS office in Ho Chi Minh City.
+- **Role:** Attendee.
 
 On September 26, 2026, I attended the First Cloud AI Journey kickoff event at the AWS office on the 26th floor in Ho Chi Minh City.
 
@@ -22,7 +27,9 @@ The event included the following main activities:
 
 ---
 
-## 1. Introduction to First Cloud AI Journey
+## Key Content & Takeaways
+
+### 1. Introduction to First Cloud AI Journey
 
 The first part of the event was an introduction to First Cloud AI Journey.
 
@@ -32,7 +39,7 @@ Through this part, I understood more clearly the program I am participating in a
 
 ---
 
-## 2. Buildrathon Kickoff
+### 2. Buildrathon Kickoff
 
 After the FCAJ introduction, the official Buildrathon kickoff took place.
 
@@ -42,7 +49,7 @@ Through this part, I understood more clearly how the program will continue and h
 
 ---
 
-## 3. Interaction with CMC Global
+### 3. Interaction with CMC Global
 
 Next was an interaction session with CMC Global.
 
@@ -56,7 +63,7 @@ This part mainly helped me learn more about CMC Global and created a more intera
 
 ---
 
-## 4. Mr. Trường's Sharing about a Chatbot Project
+### 4. Mr. Trường's Sharing about a Chatbot Project
 
 The part I was most interested in was Mr. Trường's sharing about a chatbot project.
 
@@ -73,7 +80,7 @@ Through this sharing session, I could see more clearly how a real problem in the
 
 ---
 
-## 5. Triage Bot
+### 5. Triage Bot
 
 The Triage Bot was built to support the processing and classification of information during communication between teams.
 
@@ -103,7 +110,7 @@ Through this part, I understood that building a chatbot is not only about having
 
 ---
 
-## 6. Market Slack Bot Architecture
+### 6. Market Slack Bot Architecture
 
 During the presentation, I also saw the architecture of the Market Slack Bot.
 
@@ -127,41 +134,41 @@ Besides the main flow, the system also included:
 - Internal API
 - Cron + database
 
-### Socket Mode
+#### Socket Mode
 
 Socket Mode uses WebSocket to connect with Slack.
 
-### Response Gate
+#### Response Gate
 
 Response Gate is placed before the bot processing section.
 
 From my understanding of the presentation, this component helps control when the bot should respond instead of responding to every message.
 
-### SOUL.md
+#### SOUL.md
 
 `SOUL.md` is used to define the bot's role, scope, and behavior.
 
-### Memory
+#### Memory
 
 Memory is used to keep the context of threads.
 
 This allows the bot to use previous conversation content instead of processing each message separately.
 
-### Bot Schedule
+#### Bot Schedule
 
 `bot-schedule` is used for scheduled activities.
 
-### Internal API
+#### Internal API
 
 The Internal API is used to handle jobs inside the application.
 
-### Cron + Database
+#### Cron + Database
 
 Cron + Database supports memory and cron jobs.
 
 ---
 
-## 7. What I Found Interesting
+### 7. What I Found Interesting
 
 There was a sentence on the slide:
 
@@ -183,7 +190,7 @@ From this, I understood that when designing a system, it is important to know wh
 
 ---
 
-## 8. Practical Technical Experience
+### 8. Practical Technical Experience
 
 The Triage Bot section gave me a more practical view of an AI application.
 
@@ -203,7 +210,7 @@ I also understood that a real AI system needs to be built to fit the workflow of
 
 ---
 
-## 9. Connection and Interaction
+### 9. Connection and Interaction
 
 The event gave me the opportunity to meet and interact with other members of First Cloud AI Journey.
 
@@ -213,7 +220,7 @@ Through this, I gained more understanding of how teams coordinate with each othe
 
 ---
 
-## 10. What I Learned
+## Lessons Learned & Personal Contribution
 
 After the event, I noted several things:
 
@@ -229,48 +236,32 @@ After the event, I noted several things:
 - I learned more about the basic architecture of a Slack Bot
 - I understood that an AI application includes more than just an AI model
 
----
+The part I remember most from the event was the sharing about the Triage Bot. From a communication problem between BA and Engineers, the team built a bot to support their work.
 
-## 11. Lessons Learned
+From this, I realized that when working on an AI project, the first step should be identifying the problem that needs to be solved, and then choosing an appropriate way to build the system. I also understood that a real AI application is not only about the model; it also needs supporting components such as memory, API, database, context, and mechanisms to control how the system responds.
 
-The part I remember most from the event was the sharing about the Triage Bot.
-
-From a communication problem between BA and Engineers, the team built a bot to support their work.
-
-From this, I realized that when working on an AI project, the first step should be identifying the problem that needs to be solved, and then choosing an appropriate way to build the system.
-
-I also understood that a real AI application is not only about the model. It also needs supporting components such as memory, API, database, context, and mechanisms to control how the system responds.
+Overall, the kickoff helped me understand more clearly about FCAJ and the Buildrathon, connect with other members in the program, and see how an AI application can be built from a real problem with multiple components working together.
 
 ---
 
-## 12. Some Photos from the Event
+## Event Photos
+
+### Check-in & Group Photo at the Event
+
+![End of the event](images/end.jpg)
 
 ### Kickoff Event Environment
 
 ![Event environment](images/background.jpg)
 
-### Triage Bot Project Demo
-
-![Triage Bot project demo](images/demo%20project.jpg)
-
 ### FCAJ Buildrathon Kickoff
 
 ![FCAJ Buildrathon Kickoff](images/buildhackathon.jpg)
 
+### Triage Bot Project Demo
+
+![Triage Bot project demo](images/demo%20project.jpg)
+
 ### SOUL.md Structure Demo
 
 ![SOUL.md demo](images/soul.jpg)
-
-### End of the Event
-
-![End of the event](images/end.jpg)
-
----
-
-## Summary
-
-The kickoff helped me understand more clearly about FCAJ and the Buildrathon and gave me the opportunity to interact with other members in the program.
-
-The part I was most interested in was the sharing about the Triage Bot and the Market Slack Bot architecture.
-
-Through this part, I understood that an AI application can be built from a real problem and that many components need to work together, not just the AI model.

@@ -38,7 +38,7 @@ During my participation in First Cloud AI Journey, I have documented the followi
 - **Role:** Attendee.
 - **Topics:** AWS learning paths; lessons from building Software Factories; a game project and Serverless architecture; introductions to Lambda Web Functions and AWS SQS.
 
-### [Event 5 — From Prototype to Production](4.5-event5/)
+### [Event 5 — Cloud Mastery](4.5-event5/)
 
 - **Date:** November 14, 2026.
 - **Location:** 26th floor, AWS office in Ho Chi Minh City.

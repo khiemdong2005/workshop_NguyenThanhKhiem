@@ -14,9 +14,9 @@ I completed **three technical blog posts** and attended **six program events**. 
 
 I study Artificial Intelligence at FPT University. During the internship, I spent more time on topics I had less opportunity to practice at university, such as IAM permissions and tracking AWS costs. When I came across a new concept, I usually read the documentation first and then tried it in a lab to see where it was useful.
 
-In the labs, I practiced creating a VPC, learned how public and private subnets differ, and got familiar with storing data in Amazon S3. While studying RAG, I learned to assess document retrieval and answer quality separately.
+Through the AWS labs, I practiced foundational tasks across account management, networking, and storage through to deploying and monitoring cloud services, and gradually applied those skills in my team's real project.
 
-The FCAJ attendance portal records **10 completed office visits**.
+The FCAJ attendance portal records **10 completed office visits**. Those in-person days and regular team coordination helped me adjust to a company workplace: showing up on time, following office guidelines, respecting teammates, and owning my assigned tasks. I also practiced giving clearer updates by explaining what I had already tested and where I got stuck so mentors and teammates could help more easily.
 
 The table below summarizes my assessment of my knowledge, skills, and work habits during the internship.
 
@@ -37,15 +37,19 @@ The table below summarizes my assessment of my knowledge, skills, and work habit
 
 ### Personal Reflection
 
-Looking back, I became more proactive about finding documentation, trying again when I got stuck, and recording what I learned. I also became more comfortable discussing my work, listening to feedback, and adjusting my approach.
-
-One change I noticed was how I handled unexpected lab results. I learned to compare my configuration with the documentation and check each step to see where I was getting stuck. When I needed feedback, I could explain more clearly what I had tried and what happened.
-
-I still need to ask questions sooner when requirements are unclear and balance my time more evenly between studying, practicing, and updating my worklog. Those are two habits I want to improve.
+* **Professional Knowledge:** Coming from an Artificial Intelligence major, I spent the 11-week internship learning core AWS services (IAM, VPC, EC2, S3, RDS, CloudFront, WAF, CloudWatch) and connecting them with our AI/RAG backend for **MediMind Clinical AI**. However, I still have plenty to learn when it comes to cost tuning and operating larger production systems.
+* **Self-Learning & Research:** When running into unfamiliar services or unexpected config errors, I made a habit of reading official documentation (AWS Docs, Bedrock/RAG guides) first, testing things in labs, and taking notes instead of blindly following steps.
+* **Proactiveness at Work:** I became more consistent about reading requirements carefully, verifying results after each lab or sprint, and digging into errors on my own before waiting to be reminded.
+* **Discipline & Compliance:** I respected mentors, teammates, and office rules across our in-person sessions, while still working on managing my weekly schedule more evenly and keeping my work habits and work ethic as professional as possible.
+* **Communication Skills:** I stayed open to feedback from mentors and peers and got better at summarizing what I had already tried when asking for help, though I still need to speak up earlier whenever something feels unclear.
+* **Teamwork:** Worked closely with teammates to sync backend code, UI updates, proposal docs, and workshop pages, respecting group decisions and backing each other up while bringing the app live on AWS.
+* **Problem-Solving Skills:** Rather than guessing when a lab or feature broke, I learned to read logs and check configs step by step (Docker, ports, RAG retrieval, IAM roles, AWS connections), though I still tend to hesitate too long when choosing between multiple solutions.
+* **Contribution to the Workshop:** Attended all **6 events**, wrote **3 technical blog posts**, and contributed directly to building, testing, and writing documentation for **MediMind Clinical AI** and the team's workshop, knowing there are still deeper parts I can refine further.
 
 ### Needs Improvement
 
-* **Be more decisive with ideas and planning:** Commit to clear directions and finalize work plans earlier instead of spending too long hesitating between options.
-* **Speak up when unsure and connect proactively with mentors:** Share opinions more boldly, ask questions as soon as doubts come up, and reach out proactively to mentors for timely guidance.
-* **Manage and allocate time more effectively:** Balance weekly time more evenly across learning new concepts, building the project, and updating documentation to avoid last-minute crunches.
-* **Deepen practical Cloud & AI skills:** Keep strengthening deployment and end-to-end testing skills on AWS so I can handle larger-scale workloads with more confidence.
+* **Be more decisive with plans:** Pick a direction and lock in a plan faster instead of going back and forth between options.
+* **Ask questions sooner when unsure:** Share thoughts earlier and reach out to mentors as soon as a requirement or blocker feels unclear.
+* **Keep a steadier weekly schedule:** Split time more evenly between learning new topics, coding the project, and updating the worklog to avoid last-minute rushes.
+* **Strengthen AWS deployment and testing skills:** Keep practicing end-to-end debugging and post-deploy checks to feel more confident with heavier workloads.
+* **Clarify task ownership by role earlier:** Agree on concrete responsibilities for each member based on their role and strengths right from the start so the team moves more smoothly without bottlenecks.

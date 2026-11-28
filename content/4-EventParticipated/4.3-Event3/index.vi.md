@@ -6,26 +6,28 @@ chapter: false
 pre: "<b>4.3.</b>"
 ---
 
-# FCAJ Mini Meeting: Voice AI, AWS RAM, Security Agent và AgentCore
+# FCAJ Mini Meeting
 
 ## Thông tin sự kiện
 
 - **Tên sự kiện:** FCAJ Mini Meeting.
 - **Thời gian:** Thứ Bảy, ngày 24/10/2026.
 - **Địa điểm:** Tầng 26, văn phòng AWS tại TP. Hồ Chí Minh.
-- **Vai trò của tôi:** Người tham dự.
+- **Vai trò tham gia:** Người tham dự.
 
 Ngày 24/10/2026, tôi tham gia buổi mini meeting của cộng đồng First Cloud AI Journey. Buổi chia sẻ có nhiều chủ đề, từ xây dựng Voice AI cho tiếng Việt đến chia sẻ tài nguyên giữa các tài khoản AWS, bảo mật ứng dụng web và kiến trúc AI Agent.
 
 Bài viết ghi lại những nội dung tôi tiếp thu từ buổi meeting, dựa trên ghi chú và hình ảnh chụp các slide trình bày.
 
-## 1. Hear, Think, Speak — Chia sẻ của anh Kiệt Trần
+## Nội dung chính tiếp thu
+
+### 1. Hear, Think, Speak — Chia sẻ của anh Kiệt Trần
 
 Anh Kiệt Trần, AI Engineer tại Revve AI, trình bày chủ đề **Hear, Think, Speak: Building a Vietnamese voice-AI contact center on AWS**. Tôi được nghe về nền tảng Voice AI, các ứng dụng liên quan đến phỏng vấn và contact center, cùng những vấn đề khi đưa hội thoại bằng giọng nói vào hệ thống thực tế.
 
 Điểm tôi chú ý là một cuộc hội thoại không chỉ cần câu trả lời đúng. Hệ thống còn phải nhận biết người dùng nói xong, xử lý nội dung và phản hồi với độ trễ phù hợp để cuộc trao đổi diễn ra tự nhiên.
 
-### Ba hướng xây dựng Voice Agent
+#### Ba hướng xây dựng Voice Agent
 
 Trong phần trình bày, anh Kiệt giới thiệu ba hướng tiếp cận:
 
@@ -37,7 +39,7 @@ Theo phần chia sẻ, đội ngũ vẫn chọn **Cascade cho hệ thống đang
 
 Tôi hiểu thêm rằng lựa chọn kiến trúc cần dựa vào yêu cầu thực tế: chất lượng tiếng Việt, khả năng kiểm tra nội dung, ghi log và thay thế từng thành phần khi cần.
 
-### Luồng xử lý một cuộc gọi và kiến trúc trên AWS
+#### Luồng xử lý một cuộc gọi và kiến trúc trên AWS
 
 Slide về luồng cuộc gọi cho thấy nhiều thành phần phối hợp: SIP server, media server, khử nhiễu, nhận biết lượt nói, chuyển giọng nói thành văn bản, LLM kết hợp flow engine và tạo giọng nói trả lời.
 
@@ -45,7 +47,7 @@ Phần kiến trúc Revve trên AWS giới thiệu mô hình triển khai trong 
 
 Anh Kiệt cũng chia sẻ một POC cho ngân hàng Việt Nam, với các tình huống như tiếp nhận yêu cầu, xác minh, xác định ý định và xử lý qua API hoặc chuyển sang nhân viên. Qua ví dụ này, tôi thấy rõ hơn vai trò của luồng nghiệp vụ và cơ chế chuyển tiếp cho con người trong một ứng dụng Voice AI.
 
-## 2. AWS Resource Access Manager — Chia sẻ của anh Long Huỳnh
+### 2. AWS Resource Access Manager — Chia sẻ của anh Long Huỳnh
 
 Phần tiếp theo là **AWS Resource Access Manager (AWS RAM)** do anh Long Huỳnh trình bày. Chủ đề bắt đầu từ bài toán quản lý nhiều tài khoản AWS và nhu cầu sử dụng chung tài nguyên giữa các tài khoản.
 
@@ -62,7 +64,7 @@ Theo ghi chú tại buổi chia sẻ, diễn giả đề cập khả năng chia 
 
 Phần này giúp tôi có góc nhìn ban đầu về tổ chức hạ tầng nhiều tài khoản, thay vì chỉ làm việc với từng dịch vụ trong một tài khoản riêng lẻ.
 
-## 3. AWS Security Agent — Chia sẻ của anh Thịnh
+### 3. AWS Security Agent — Chia sẻ của anh Thịnh
 
 Anh Thịnh chia sẻ chủ đề **Securing Your Web Apps With AWS Security Agent**. Tôi được giới thiệu cách tiếp cận bảo mật ứng dụng web với sự hỗ trợ của agent và những yếu tố cần cân nhắc khi áp dụng vào dự án.
 
@@ -72,7 +74,7 @@ Qua đó, tôi hiểu thêm rằng việc xem xét bảo mật có thể bắt �
 
 Ngoài tính năng, anh Thịnh còn đề cập đến chi phí thông qua phần **The Pricing Reality**. Bài học tôi ghi lại là cần xem xét phạm vi kiểm tra và thời gian agent thực hiện công việc khi đánh giá chi phí sử dụng.
 
-## 4. Amazon Bedrock AgentCore — Chia sẻ của anh Xuân An
+### 4. Amazon Bedrock AgentCore — Chia sẻ của anh Xuân An
 
 Anh Xuân An trình bày về **Amazon Bedrock AgentCore**, tập trung vào Runtime và Memory Architecture. Nội dung mở đầu giới thiệu AI Agent, Agentic AI và Agentic System, sau đó đi vào các phần AgentCore Runtime và AgentCore Memory.
 
@@ -80,7 +82,7 @@ Anh Xuân An trình bày về **Amazon Bedrock AgentCore**, tập trung vào Run
 
 Tôi cũng ghi chú thêm các nội dung **Kiro Crew** và **App & Extensibility** được nhắc đến trong buổi chia sẻ. Đây là những chủ đề tôi cần tìm hiểu thêm để hiểu rõ cách ứng dụng vào quá trình phát triển dự án.
 
-## 5. Kết quả và bài học rút ra
+## Bài học rút ra / Đóng góp cá nhân
 
 Sau buổi mini meeting, tôi có thêm những hiểu biết ban đầu:
 
@@ -90,13 +92,9 @@ Sau buổi mini meeting, tôi có thêm những hiểu biết ban đầu:
 - Nhận thức rõ hơn việc xem xét bảo mật từ giai đoạn thiết kế và cân nhắc chi phí khi sử dụng công cụ hỗ trợ.
 - Làm quen với AgentCore Runtime, Memory và cách tổ chức thông tin trong một phiên tương tác.
 
-Ở giai đoạn dự án của tôi đang bắt đầu dựng UI và khung Backend, các phần chia sẻ giúp tôi biết thêm những thành phần cần tìm hiểu về sau. Tôi xem đây là kiến thức tham khảo để hiểu cấu trúc hệ thống, chưa phải những công nghệ đã được triển khai đầy đủ trong dự án.
+Ở giai đoạn dự án của tôi đang bắt đầu dựng UI và khung Backend, các phần chia sẻ giúp tôi biết thêm những thành phần cần tìm hiểu về sau; tôi xem đây là kiến thức tham khảo để hiểu cấu trúc hệ thống thay vì những công nghệ đã triển khai đầy đủ trong dự án.
 
-## Cảm nhận cá nhân
-
-Phần tôi thấy gần với quá trình làm dự án nhất là cách mỗi hệ thống được chia thành các thành phần có vai trò rõ ràng. Từ Voice AI đến AI Agent, việc chọn mô hình chỉ là một phần; tôi còn cần hiểu dữ liệu đi qua đâu, xử lý như thế nào và cách quản lý phiên tương tác.
-
-Buổi meeting giúp tôi có thêm định hướng học tập, đồng thời có cơ hội gặp gỡ và nghe kinh nghiệm thực tế từ các anh chị trong cộng đồng FCAJ.
+Phần tôi thấy gần với quá trình làm dự án nhất là cách mỗi hệ thống được chia thành các thành phần có vai trò rõ ràng: từ Voice AI đến AI Agent, việc chọn mô hình chỉ là một phần, còn cần hiểu dữ liệu đi qua đâu, xử lý thế nào và cách quản lý phiên tương tác. Buổi meeting giúp tôi có thêm định hướng học tập và có cơ hội gặp gỡ, nghe kinh nghiệm thực tế từ các anh chị trong cộng đồng FCAJ.
 
 ## Hình ảnh tham gia sự kiện
 

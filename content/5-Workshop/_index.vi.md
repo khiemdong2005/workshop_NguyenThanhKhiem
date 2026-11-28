@@ -14,7 +14,7 @@ Hướng dẫn thực hành theo từng bước (`Step-by-Step`) triển khai n�
 - **Video Demo Live (YouTube):** https://www.youtube.com/watch?v=vF3kyvuShqo
 - **Mã nguồn triển khai (`main`):** https://github.com/MediMind-Clinical-AI/chatbot_medical
 
-## Lộ trình thực hành (7 chương chuẩn FCAJ)
+## Lộ trình thực hành (8 chương — 7 mục chuẩn FCAJ + Hướng phát triển tương lai)
 
 | Chương | Nội dung | Trạng thái |
 | :--- | :--- | :---: |
@@ -25,3 +25,4 @@ Hướng dẫn thực hành theo từng bước (`Step-by-Step`) triển khai n�
 | **5.5** | [Vận hành CloudWatch, Kiểm soát Chi phí & Kiểm thử Live (5 bước)](5.5-Operations/) | ✅ Hoàn thành |
 | **5.6** | [Dọn dẹp tài nguyên AWS (Kịch bản sẵn sàng, chờ chạy sau khi bảo vệ live)](5.6-Cleanup/) | ⏳ Chưa thực hiện |
 | **5.7** | [Minh chứng sản phẩm chạy thực tế (Live HTTPS & Video Demo YouTube)](5.7-Live-Demo/) | ✅ Hoàn thành |
+| **5.8** | [Hướng phát triển tương lai (Tính năng, Hybrid OCR & Nâng cấp AWS)](5.8-Future-Enhancements/) | ✅ Hoàn thành |

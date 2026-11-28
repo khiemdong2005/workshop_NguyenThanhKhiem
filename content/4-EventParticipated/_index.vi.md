@@ -38,7 +38,7 @@ Trong quá trình tham gia First Cloud AI Journey, tôi đã ghi lại 6 sự ki
 - **Vai trò:** Người tham dự.
 - **Nội dung:** Lộ trình học AWS; kinh nghiệm xây dựng Software Factories; dự án game và kiến trúc Serverless; giới thiệu Lambda Web Functions và AWS SQS.
 
-### [Event 5 — From Prototype to Production](4.5-event5/)
+### [Event 5 — Cloud Mastery](4.5-event5/)
 
 - **Thời gian:** 14/11/2026.
 - **Địa điểm:** Tầng 26, văn phòng AWS tại TP. Hồ Chí Minh.

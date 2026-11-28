@@ -6,26 +6,28 @@ chapter: false
 pre: "<b>4.3.</b>"
 ---
 
-# FCAJ Mini Meeting: Voice AI, AWS RAM, Security Agent, and AgentCore
+# FCAJ Mini Meeting
 
 ## Event Information
 
-- **Event:** FCAJ Mini Meeting.
+- **Event Name:** FCAJ Mini Meeting.
 - **Date:** Saturday, October 24, 2026.
 - **Location:** 26th floor, AWS office in Ho Chi Minh City.
-- **My role:** Attendee.
+- **Role:** Attendee.
 
 On October 24, 2026, I attended a mini meeting organized by the First Cloud AI Journey community. The sessions covered Vietnamese Voice AI, resource sharing across AWS accounts, web application security, and AI Agent architecture.
 
 This report records what I learned from the meeting, based on my notes and photographs of the presentation slides.
 
-## 1. Hear, Think, Speak — Session by Kiet Tran
+## Key Content & Takeaways
+
+### 1. Hear, Think, Speak — Session by Kiet Tran
 
 Kiet Tran, an AI Engineer at Revve AI, presented **Hear, Think, Speak: Building a Vietnamese voice-AI contact center on AWS**. I heard about the Voice AI platform, applications related to interviews and contact centers, and the challenges of bringing voice conversations into a real system.
 
 One point that stood out was that a conversation needs more than a correct answer. The system also needs to detect when the user has finished speaking, process the input, and respond with suitable latency to keep the interaction natural.
 
-### Three Approaches to Building a Voice Agent
+#### Three Approaches to Building a Voice Agent
 
 The presentation introduced three approaches:
 
@@ -37,7 +39,7 @@ According to the session, the team continued to use **Cascade in production** wh
 
 I learned that architecture choices should reflect practical requirements, including Vietnamese speech quality, content review, logging, and the ability to replace individual components.
 
-### Call Processing and AWS Architecture
+#### Call Processing and AWS Architecture
 
 The call-flow slide showed several cooperating components: a SIP server, media server, noise cancellation, turn detection, speech-to-text, an LLM with a flow engine, and text-to-speech.
 
@@ -45,7 +47,7 @@ The Revve architecture presentation described deployment within one Region and w
 
 Kiet also shared a POC for a Vietnamese bank, covering request intake, verification, intent identification, and handling through APIs or transfer to a human agent. This example helped me understand the importance of business workflows and human handoff in a Voice AI application.
 
-## 2. AWS Resource Access Manager — Session by Long Huynh
+### 2. AWS Resource Access Manager — Session by Long Huynh
 
 Long Huynh presented **AWS Resource Access Manager (AWS RAM)**. The session began with the challenges of managing multiple AWS accounts and the need to share resources between them.
 
@@ -62,7 +64,7 @@ According to my notes from the session, the speaker mentioned support for sharin
 
 This session gave me an initial view of infrastructure organization across multiple accounts, beyond working with individual services in a single account.
 
-## 3. AWS Security Agent — Session by Thinh
+### 3. AWS Security Agent — Session by Thinh
 
 Thinh presented **Securing Your Web Apps With AWS Security Agent**. I was introduced to an approach to web application security supported by an agent and the considerations involved in applying it to a project.
 
@@ -72,7 +74,7 @@ This helped me understand that security review can begin with system documentati
 
 Thinh also discussed costs in a section titled **The Pricing Reality**. My takeaway was to consider the scope of the assessment and the time an agent spends performing its tasks when evaluating usage costs.
 
-## 4. Amazon Bedrock AgentCore — Session by Xuan An
+### 4. Amazon Bedrock AgentCore — Session by Xuan An
 
 Xuan An presented **Amazon Bedrock AgentCore**, focusing on Runtime and Memory Architecture. The session introduced AI Agent, Agentic AI, and Agentic System concepts before moving into AgentCore Runtime and AgentCore Memory.
 
@@ -80,7 +82,7 @@ In the Memory section, I heard about organizing interactions as events and conce
 
 I also noted **Kiro Crew** and **App & Extensibility**, which were mentioned during the meeting. These are topics I would like to explore further to understand how they could relate to project development.
 
-## 5. Results and Lessons Learned
+## Lessons Learned & Personal Contribution
 
 The mini meeting gave me an initial understanding of several topics:
 
@@ -90,13 +92,9 @@ The mini meeting gave me an initial understanding of several topics:
 - The value of reviewing security during design and considering costs when using supporting tools.
 - AgentCore Runtime, Memory, and the organization of information within an interaction session.
 
-At this stage, my project is only beginning to take shape through its UI and Backend skeleton. The sessions helped me identify components to study later. I see them as reference knowledge for understanding system structure, rather than technologies I have already fully implemented in my project.
+At this stage, my project is only beginning to take shape through its UI and Backend skeleton. The sessions helped me identify components to study later, and I treat them as reference knowledge for understanding system structure rather than technologies already implemented in my project.
 
-## Personal Reflection
-
-The most relevant lesson for my project was how each system is divided into components with clear responsibilities. For both Voice AI and AI Agents, choosing a model is only one part of the work. I also need to understand where data goes, how it is processed, and how interaction sessions are managed.
-
-The meeting gave me further direction for learning and an opportunity to meet community members and hear practical experience from FCAJ speakers.
+The most relevant lesson for my project was how each system is divided into components with clear responsibilities. For both Voice AI and AI Agents, choosing a model is only one part of the work; I also need to understand where data goes, how it is processed, and how interaction sessions are managed. The meeting gave me further direction for learning and an opportunity to meet community members and hear practical experience from FCAJ speakers.
 
 ## Event Photos
 

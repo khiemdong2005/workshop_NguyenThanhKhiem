@@ -8,7 +8,12 @@ pre: "<b>4.1.</b>"
 
 # FCAJ Buildrathon Kickoff
 
-## Giới thiệu sự kiện
+## Thông tin sự kiện
+
+- **Tên sự kiện:** FCAJ Buildrathon Kickoff
+- **Thời gian:** Thứ Bảy, ngày 26/09/2026.
+- **Địa điểm:** Tầng 26, văn phòng AWS tại TP. Hồ Chí Minh.
+- **Vai trò tham gia:** Người tham dự.
 
 Ngày 26/09/2026, tôi tham gia buổi kickoff của First Cloud AI Journey tại tầng 26, văn phòng AWS tại TP. Hồ Chí Minh.
 
@@ -22,7 +27,9 @@ Buổi event gồm các phần chính:
 
 ---
 
-## 1. Giới thiệu về First Cloud AI Journey
+## Nội dung chính tiếp thu
+
+### 1. Giới thiệu về First Cloud AI Journey
 
 Phần đầu tiên của buổi event là giới thiệu về First Cloud AI Journey.
 
@@ -32,7 +39,7 @@ Qua phần này, tôi hiểu rõ hơn về chương trình mình đang tham gia 
 
 ---
 
-## 2. Kickoff Buildrathon
+### 2. Kickoff Buildrathon
 
 Sau phần giới thiệu FCAJ là phần kickoff chính thức của Buildrathon.
 
@@ -42,7 +49,7 @@ Qua phần này, tôi hiểu rõ hơn về quá trình tham gia chương trình 
 
 ---
 
-## 3. Phần giao lưu từ CMC Global
+### 3. Phần giao lưu từ CMC Global
 
 Tiếp theo là phần giao lưu với CMC Global.
 
@@ -56,7 +63,7 @@ Phần này chủ yếu giúp tôi biết thêm về CMC Global và tạo không
 
 ---
 
-## 4. Phần chia sẻ của anh Trường về dự án chatbot
+### 4. Phần chia sẻ của anh Trường về dự án chatbot
 
 Phần tôi quan tâm nhất trong event là phần anh Trường chia sẻ về một dự án chatbot.
 
@@ -73,7 +80,7 @@ Qua phần chia sẻ này, tôi thấy rõ hơn cách một vấn đề thực t
 
 ---
 
-## 5. Triage Bot
+### 5. Triage Bot
 
 Triage Bot được xây dựng để hỗ trợ việc xử lý và phân loại thông tin trong quá trình trao đổi giữa các team.
 
@@ -103,7 +110,7 @@ Qua phần này, tôi hiểu thêm rằng khi xây dựng chatbot thì không ch
 
 ---
 
-## 6. Kiến trúc Market Slack Bot
+### 6. Kiến trúc Market Slack Bot
 
 Trong phần trình bày, tôi được xem kiến trúc của Market Slack Bot.
 
@@ -127,41 +134,41 @@ Ngoài luồng chính, hệ thống còn có các thành phần:
 - Internal API
 - Cron + database
 
-### Socket Mode
+#### Socket Mode
 
 Socket Mode sử dụng WebSocket để kết nối với Slack.
 
-### Response Gate
+#### Response Gate
 
 Response Gate nằm trước phần xử lý của bot.
 
 Theo cách tôi hiểu từ phần trình bày, thành phần này giúp kiểm soát khi nào bot nên phản hồi thay vì message nào cũng trả lời.
 
-### SOUL.md
+#### SOUL.md
 
 `SOUL.md` được dùng để định nghĩa vai trò, phạm vi và cách bot hoạt động.
 
-### Memory
+#### Memory
 
 Memory được dùng để giữ context của các thread.
 
 Nhờ vậy bot có thể dựa vào nội dung trao đổi trước đó thay vì chỉ xử lý từng message riêng lẻ.
 
-### Bot Schedule
+#### Bot Schedule
 
 `bot-schedule` được dùng cho các hoạt động đã được lên lịch.
 
-### Internal API
+#### Internal API
 
 Internal API được dùng để xử lý các job bên trong application.
 
-### Cron + Database
+#### Cron + Database
 
 Cron + Database hỗ trợ phần memory và các cron jobs.
 
 ---
 
-## 7. Điều tôi thấy đáng chú ý
+### 7. Điều tôi thấy đáng chú ý
 
 Trong slide có câu:
 
@@ -183,7 +190,7 @@ Qua đó, tôi hiểu thêm rằng khi thiết kế một hệ thống thì cầ
 
 ---
 
-## 8. Trải nghiệm kỹ thuật thực tế
+### 8. Trải nghiệm kỹ thuật thực tế
 
 Phần Triage Bot là phần giúp tôi có thêm góc nhìn thực tế về một AI application.
 
@@ -203,7 +210,7 @@ Tôi cũng hiểu thêm rằng một hệ thống AI thực tế cần được 
 
 ---
 
-## 9. Kết nối và trao đổi
+### 9. Kết nối và trao đổi
 
 Buổi event giúp tôi có cơ hội gặp và giao lưu với các thành viên khác trong First Cloud AI Journey.
 
@@ -213,7 +220,7 @@ Qua đó, tôi có thêm góc nhìn về cách các team phối hợp với nhau
 
 ---
 
-## 10. Những gì tôi học được
+## Bài học rút ra / Đóng góp cá nhân
 
 Sau buổi event, tôi ghi lại được một số điều:
 
@@ -229,48 +236,30 @@ Sau buổi event, tôi ghi lại được một số điều:
 - Biết thêm kiến trúc cơ bản của một Slack Bot
 - Hiểu rằng một AI application không chỉ có model mà còn có nhiều thành phần khác xung quanh
 
----
+Điều tôi nhớ nhất sau buổi event là phần chia sẻ về Triage Bot. Từ một vấn đề trong quá trình trao đổi giữa BA và Engineer, team đã xây dựng một bot để hỗ trợ công việc. Qua đó, tôi thấy rằng khi làm một project AI thì trước tiên cần xác định vấn đề cần giải quyết, sau đó mới lựa chọn cách xây dựng hệ thống phù hợp; một ứng dụng AI thực tế không chỉ có model mà còn cần memory, API, database, context và cơ chế kiểm soát phản hồi.
 
-## 11. Bài học rút ra
-
-Điều tôi nhớ nhất sau buổi event là phần chia sẻ về Triage Bot.
-
-Từ một vấn đề trong quá trình trao đổi giữa BA và Engineer, team đã xây dựng một bot để hỗ trợ công việc.
-
-Qua đó, tôi thấy rằng khi làm một project AI thì trước tiên cần xác định vấn đề cần giải quyết, sau đó mới lựa chọn cách xây dựng hệ thống phù hợp.
-
-Tôi cũng hiểu thêm rằng một AI application thực tế không chỉ có model mà còn cần các thành phần hỗ trợ như memory, API, database, context và các cơ chế kiểm soát cách hệ thống phản hồi.
+Buổi kickoff giúp tôi hiểu rõ hơn về FCAJ, Buildrathon và có thêm cơ hội giao lưu với các thành viên khác để áp dụng tư duy xây dựng hệ thống nhiều thành phần phối hợp vào dự án của nhóm.
 
 ---
 
-## 12. Một số hình ảnh khi tham gia sự kiện
+## Hình ảnh tham gia sự kiện
+
+### Ảnh check-in cùng nhóm tại sự kiện
+
+![Kết thúc sự kiện](images/end.jpg)
 
 ### Không gian tại buổi kickoff
 
 ![Không gian tại sự kiện](images/background.jpg)
 
-### Phần demo dự án Triage Bot
-
-![Demo dự án Triage Bot](images/demo%20project.jpg)
-
 ### FCAJ Buildrathon Kickoff
 
 ![FCAJ Buildrathon Kickoff](images/buildhackathon.jpg)
 
+### Phần demo dự án Triage Bot
+
+![Demo dự án Triage Bot](images/demo%20project.jpg)
+
 ### Phần demo cấu trúc SOUL.md
 
 ![Demo SOUL.md](images/soul.jpg)
-
-### Kết thúc buổi event
-
-![Kết thúc sự kiện](images/end.jpg)
-
----
-
-## Tổng kết
-
-Buổi kickoff giúp tôi hiểu rõ hơn về FCAJ, Buildrathon và có cơ hội giao lưu với các thành viên trong chương trình.
-
-Phần tôi quan tâm nhất là phần chia sẻ về Triage Bot và kiến trúc Market Slack Bot.
-
-Qua phần này, tôi hiểu thêm rằng một AI application được xây dựng từ một vấn đề thực tế và có nhiều thành phần phối hợp với nhau chứ không chỉ có AI model.

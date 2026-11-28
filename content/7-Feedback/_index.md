@@ -10,25 +10,29 @@ pre: " <b> 7. </b> "
 
 Joining the **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** program from **14/09/2026** to **28/11/2026** gave me a clear view of how an AI application goes from an initial outline to running live on AWS.
 
-* **Working Environment:** The working environment at the AWS Vietnam office is professional, modern, and spacious, keeping a real company schedule from work hours and team discussions to lunch breaks. Being there helped me shift from student habits to workplace routines.
-* **Mentor & Admin Support:** Whenever I asked questions, mentors helped out enthusiastically and walked through the details—from AWS architecture decisions to topics tied directly to my AI major—while suggesting practical directions to broaden our outlook. The coordinators also stayed on top of schedules and report milestones.
-* **Alignment with Academic Major & Skill Growth:** Before FCAJ, I mainly ran models and web apps locally. By the end of the program, I had filled in my missing Cloud fundamentals—learning how to package an application, deploy it on AWS, and verify it in a live environment—opening up a Cloud + AI direction in my CV. Expert talks during the workshops also gave me clearer career perspective beyond just training models.
-* **Program Organization:** The 11-week pacing felt well balanced: the first half focused on building fundamentals through hands-on labs before moving into a full team project. The lab-aligned workshops helped reinforce what I practiced, alongside clear guidance on billing checks and resource cleanup.
+* **Working Environment:** The AWS Vietnam office is modern, spacious, and professional, following a regular company rhythm from work hours and group discussions to lunch breaks. Working on-site helped me shift from student habits to real workplace routines.
+* **Mentor & Admin Support:** Whenever I had questions, mentors responded enthusiastically and explained things thoroughly (from AWS architecture choices to parts closely tied to my AI major) while suggesting practical ways forward for the team. The coordinators also kept us on schedule and helped out quickly during report preparation.
+* **Alignment with Academic Major & Skill Growth:** Before FCAJ, I mostly ran models and web apps locally. By the end of the program, I had picked up the Cloud skills I was missing, learning how to package an application, deploy it on AWS, and verify it live. That gave me a stronger Cloud + AI direction for my CV, and the workshop talks helped clarify what kind of role I want after graduating.
+* **Program Organization:** The 11-week schedule felt well paced: the first half built up basics through labs before moving into a full team project. Because the workshops stayed close to the lab topics, it was easy to review what we practiced alongside clear billing checks and cleanup steps.
 
 ---
 
 ### 2. Level of Satisfaction
 
 * **Level:** **Very Satisfied.**
-* **Why:** The internship matched what I hoped for in a practical program: instead of stopping at slides or isolated exercises, I got to follow the whole path from initial ideation and architecture design to deploying **MediMind Clinical AI** on AWS and testing a working product. Beyond technical skills, keeping regular office hours—from daily work sessions and lunch breaks to talking with mentors and peers—helped me adjust smoothly to a real company pace before graduation.
+* **Why:**
+  1. **Full hands-on project flow:** Rather than stopping at slides or small exercises, I took part from initial ideation and architecture design all the way to deploying **MediMind Clinical AI** live on AWS and testing the finished app.
+  2. **Stronger teamwork and team bonding:** Working closely with teammates gave us plenty of chances to share ideas and debug issues together.
+  3. **Getting used to a real office pace:** Following regular office hours (work sessions, lunch breaks, and chatting with mentors and peers) helped me get comfortable with company life before graduation.
 
 ---
 
 ### 3. Areas for Improvement
 
-* **Assign mentors per team alongside current program management:** In parallel with the existing overall management structure, pairing mentors with individual teams would encourage closer communication, more frequent sharing, and timely project feedback.
-* **Include simulated real-world enterprise project cases:** Adding case studies and simulated scenarios modeled after actual enterprise projects would give interns stronger hands-on practice in tackling realistic business and technical problems.
-* **Increase on-site office sessions:** Offering more opportunities to work directly at the office would help interns experience corporate routines more deeply and interact face to face with mentors and fellow teams.
+* **Assign mentors closer to each team alongside current management:** In addition to the current overall program structure, having a mentor follow each individual team would make sharing and stage-by-stage project feedback more direct.
+* **Add simulated cases from real company projects:** Including more realistic company scenarios would give interns more practice handling real-world constraints and requirements.
+* **Increase on-site office days:** Having more in-person office days would let interns experience workplace habits more often and talk face to face with mentors and other teams.
+* **Host more hands-on lab workshops:** Running additional guided lab sessions would give interns more practical repetition and confidence when configuring AWS services.
 
 ---
 
