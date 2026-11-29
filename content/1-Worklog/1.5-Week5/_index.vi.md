@@ -19,7 +19,7 @@ pre: "<b>1.5.</b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | <ul><li>Tìm hiểu quy trình làm một dự án AI, từ yêu cầu người dùng và chuẩn bị dữ liệu đến huấn luyện, đánh giá mô hình, tích hợp với ứng dụng và kiểm thử toàn bộ luồng.</li></ul> | 12/10/2026 | 12/10/2026 |  |
+| 2 | <ul><li>Tìm hiểu quy trình làm một dự án AI, từ yêu cầu người dùng và chuẩn bị dữ liệu đến huấn luyện, đánh giá mô hình, tích hợp với ứng dụng và kiểm thử toàn bộ luồng.</li></ul> | 12/10/2026 | 12/10/2026 | [Dự án](https://github.com/MediMind-Clinical-AI/chatbot_medical) |
 | 3 | <ul><li>Khảo sát vai trò của Amazon SageMaker, Amazon Bedrock, Amazon Rekognition và Amazon Comprehend trong ứng dụng AI.</li></ul> | 13/10/2026 | 13/10/2026 | https://cloudjourney.awsfcaj.com/ |
 | 4 | <ul><li>Tìm hiểu cách lưu trữ dữ liệu cho AI bằng Amazon S3</li><li>Tìm hiểu vai trò của dữ liệu trong quá trình huấn luyện và kiểm thử mô hình AI</li><li>Ghi chú cách tổ chức dữ liệu đầu vào cho hệ thống AI</li></ul> | 14/10/2026 | 14/10/2026 | https://cloudjourney.awsfcaj.com/ |
 | 5 | <ul><li>Tìm hiểu kiến trúc cơ bản của một hệ thống AI trên AWS</li><li>Xác định các thành phần chính: frontend, backend, storage, AI service/model và database</li><li>Phác thảo dự án ở mức tổng thể. Xác định người dùng, các nhóm chức năng chính và cách giao diện, backend, dịch vụ AI và nơi lưu dữ liệu kết nối với nhau.</li></ul> | 15/10/2026 | 15/10/2026 | [Dự án](https://github.com/MediMind-Clinical-AI/chatbot_medical)<br>https://cloudjourney.awsfcaj.com/ |
