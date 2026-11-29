@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>4.2.</b>"
 ---
 
-# AWS Cloud and AI Day Hanoi
-
 ## Thông tin sự kiện
 
 - **Tên sự kiện:** AWS Cloud and AI Day Hanoi

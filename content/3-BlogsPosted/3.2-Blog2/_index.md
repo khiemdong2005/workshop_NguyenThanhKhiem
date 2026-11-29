@@ -5,8 +5,6 @@ chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
-# Amazon Transcribe Medical: Turning medical speech into text
-
 During an appointment, a clinician may need to document symptoms, medical history, and medications while speaking with a patient. Manual notes can divide attention between the conversation and the medical record.
 
 Amazon Transcribe Medical is an AWS automatic speech recognition service for medical speech. It converts dictation or conversations into draft transcripts for a healthcare professional to review and correct.

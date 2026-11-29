@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>4.4.</b>"
 ---
 
-# AWS First Cloud AI Journey Community Day
-
 ## Event Information
 
 - **Event Name:** AWS First Cloud AI Journey Community Day.

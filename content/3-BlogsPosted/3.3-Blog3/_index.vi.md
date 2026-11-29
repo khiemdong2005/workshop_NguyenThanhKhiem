@@ -5,8 +5,6 @@ chapter: false
 pre: " <b> 3.3. </b> "
 ---
 
-# Amazon Bedrock Evaluations: Đánh giá chất lượng ứng dụng RAG
-
 Ứng dụng RAG có thể trả lời trôi chảy nhưng vẫn tìm sai tài liệu, bỏ sót ý hoặc thêm thông tin không có trong nguồn. Amazon Bedrock Evaluations giúp kiểm tra những vấn đề này bằng bộ câu hỏi mẫu, sau đó cung cấp điểm số và lời giải thích để nhóm phát triển xác định phần cần cải thiện.
 
 ## Tổng quan về các tính năng

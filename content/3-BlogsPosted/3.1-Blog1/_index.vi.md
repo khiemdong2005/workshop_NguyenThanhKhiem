@@ -5,8 +5,6 @@ chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-# Amazon Comprehend Medical – AWS xử lý và trích xuất dữ liệu từ văn bản y tế như thế nào?
-
 Thông tin y tế thường nằm trong ghi chú của bác sĩ, tóm tắt xuất viện, kết quả xét nghiệm hoặc hồ sơ bệnh án dưới dạng văn bản tự do. Với câu “Patient reports headache and fever. The doctor prescribed Ibuprofen 200 mg every 6 hours.”, ứng dụng cần phân biệt triệu chứng, tên thuốc, liều lượng và tần suất sử dụng trước khi lưu thành dữ liệu có cấu trúc.
 
 Amazon Comprehend Medical là dịch vụ xử lý ngôn ngữ tự nhiên (NLP) của AWS dành cho văn bản lâm sàng. Dịch vụ dùng mô hình được huấn luyện sẵn để phát hiện thực thể y tế và trả về kết quả cùng điểm tin cậy; nhà phát triển không cần tự huấn luyện mô hình cho bước nhận diện cơ bản.

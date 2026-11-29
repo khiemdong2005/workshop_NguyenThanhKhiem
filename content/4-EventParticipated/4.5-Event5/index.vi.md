@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>4.5.</b>"
 ---
 
-# Cloud Mastery
-
 ## Thông tin sự kiện
 
 - **Tên sự kiện:** Cloud Mastery.

@@ -5,8 +5,6 @@ chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
-# Amazon Transcribe Medical: Chuyển lời nói y tế thành văn bản như thế nào?
-
 Trong buổi khám, bác sĩ vừa trò chuyện với bệnh nhân vừa cần ghi lại triệu chứng, tiền sử bệnh và thuốc đang sử dụng. Ghi chép thủ công có thể khiến bác sĩ phải chia sự chú ý giữa cuộc trao đổi và hồ sơ bệnh án.
 
 Amazon Transcribe Medical là dịch vụ nhận dạng giọng nói y tế của AWS. Dịch vụ chuyển lời đọc chính tả hoặc hội thoại y tế thành bản chép lời để nhân viên y tế rà soát và chỉnh sửa.

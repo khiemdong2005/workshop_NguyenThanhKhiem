@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>4.3.</b>"
 ---
 
-# FCAJ Mini Meeting
-
 ## Event Information
 
 - **Event Name:** FCAJ Mini Meeting.

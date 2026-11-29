@@ -5,8 +5,6 @@ chapter: false
 pre: " <b> 3.3. </b> "
 ---
 
-# Amazon Bedrock Evaluations: Assessing RAG applications
-
 A retrieval augmented generation (RAG) application may produce fluent answers while retrieving the wrong documents, omitting important points, or adding claims absent from its sources. Amazon Bedrock Evaluations helps teams test these problems with a question set and inspect scores and explanations.
 
 ## Evaluation modes

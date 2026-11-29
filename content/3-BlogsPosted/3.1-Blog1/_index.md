@@ -5,8 +5,6 @@ chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-# Amazon Comprehend Medical: Extracting data from clinical text
-
 Clinical information often appears in unstructured notes, discharge summaries, test results, and patient records. In “Patient reports headache and fever. The doctor prescribed Ibuprofen 200 mg every 6 hours,” an application must distinguish symptoms, medication, dosage, and frequency before storing structured data.
 
 Amazon Comprehend Medical is an AWS natural language processing service for clinical text. Its pretrained models detect medical entities and return confidence scores, so developers can build a basic extraction workflow without training their own model.

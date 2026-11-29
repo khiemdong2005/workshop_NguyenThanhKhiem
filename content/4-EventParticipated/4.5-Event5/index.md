@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>4.5.</b>"
 ---
 
-# Cloud Mastery
-
 ## Event Information
 
 - **Event Name:** Cloud Mastery.

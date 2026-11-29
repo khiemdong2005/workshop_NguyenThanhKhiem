@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>4.6.</b>"
 ---
 
-# AWS Student Community Day Vietnam 2026
-
 ## Thông tin sự kiện
 
 - **Tên sự kiện:** AWS Student Community Day Vietnam 2026.

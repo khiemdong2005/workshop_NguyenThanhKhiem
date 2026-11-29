@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>4.4.</b>"
 ---
 
-# AWS First Cloud AI Journey Community Day
-
 ## Thông tin sự kiện
 
 - **Tên sự kiện:** AWS First Cloud AI Journey Community Day.

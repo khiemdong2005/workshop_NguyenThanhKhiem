@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>4.1.</b>"
 ---
 
-# FCAJ Buildrathon Kickoff
-
 ## Event Information
 
 - **Event Name:** FCAJ Buildrathon Kickoff

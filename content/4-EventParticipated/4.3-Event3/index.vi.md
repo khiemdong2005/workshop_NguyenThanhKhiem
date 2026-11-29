@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>4.3.</b>"
 ---
 
-# FCAJ Mini Meeting
-
 ## Thông tin sự kiện
 
 - **Tên sự kiện:** FCAJ Mini Meeting.

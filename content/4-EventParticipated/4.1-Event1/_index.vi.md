@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>4.1.</b>"
 ---
 
-# FCAJ Buildrathon Kickoff
-
 ## Thông tin sự kiện
 
 - **Tên sự kiện:** FCAJ Buildrathon Kickoff
