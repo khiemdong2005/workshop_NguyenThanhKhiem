@@ -1,6 +1,6 @@
 ---
 title: "Amazon Bedrock Evaluations – đánh giá chất lượng ứng dụng RAG"
-weight: 1
+weight: 3
 chapter: false
 pre: " <b> 3.3. </b> "
 ---

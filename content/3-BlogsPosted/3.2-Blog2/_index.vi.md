@@ -1,6 +1,6 @@
 ---
 title: "Amazon Transcribe Medical – chuyển lời nói y tế thành văn bản"
-weight: 1
+weight: 2
 chapter: false
 pre: " <b> 3.2. </b> "
 ---
