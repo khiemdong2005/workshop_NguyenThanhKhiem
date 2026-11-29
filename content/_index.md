@@ -27,7 +27,7 @@ chapter: false
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 14/09/2026 to 28/11/2026
+&emsp; **Internship Duration:** From 14/09/2026 to 30/11/2026
 
 ![Profile picture of Nguyễn Thành Khiêm](/images/nguyen-thanh-khiem.jpg)
 

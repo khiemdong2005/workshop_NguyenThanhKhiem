@@ -8,7 +8,7 @@ pre: " <b> 6. </b> "
 
 ### Internship Summary
 
-I took part in the **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** at Amazon Web Services Vietnam from **September 14 to November 28, 2026**. Over 11 weeks, I learned AWS fundamentals through hands-on labs. I became more comfortable reading technical documentation, using the AWS Console and AWS CLI, and checking my results after each lab.
+I took part in the **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** at Amazon Web Services Vietnam from **September 14 to November 30, 2026**. Over 11 weeks, I learned AWS fundamentals through hands-on labs. I became more comfortable reading technical documentation, using the AWS Console and AWS CLI, and checking my results after each lab.
 
 I completed **three technical blog posts** and attended **six program events**. Writing the posts helped me practice explaining technical concepts in my own words. The events gave me a chance to hear how others ask questions and approach problems.
 

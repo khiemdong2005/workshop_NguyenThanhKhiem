@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This worklog covers the First Cloud AI Journey internship period from 14 September to 28 November 2026. I recorded my objectives, daily tasks, and results by week. I started with AWS fundamentals and hands-on labs, then used what I learned to draft an AI project proposal and develop a healthcare application.
+This worklog covers the First Cloud AI Journey internship period from 14 September to 30 November 2026. I recorded my objectives, daily tasks, and results by week. I started with AWS fundamentals and hands-on labs, then used what I learned to draft an AI project proposal and develop a healthcare application.
 
 ## Weekly entries
 

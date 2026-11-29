@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Nhật ký này ghi lại quá trình thực tập trong chương trình First Cloud AI Journey từ ngày 14/09 đến 28/11/2026. Mỗi tuần, tôi ghi lại mục tiêu, công việc theo ngày và kết quả đạt được. Tôi bắt đầu bằng kiến thức nền tảng và các bài thực hành AWS, sau đó áp dụng vào việc viết đề xuất dự án AI và phát triển ứng dụng hỗ trợ y tế.
+Nhật ký này ghi lại quá trình thực tập trong chương trình First Cloud AI Journey từ ngày 14/09 đến 30/11/2026. Mỗi tuần, tôi ghi lại mục tiêu, công việc theo ngày và kết quả đạt được. Tôi bắt đầu bằng kiến thức nền tảng và các bài thực hành AWS, sau đó áp dụng vào việc viết đề xuất dự án AI và phát triển ứng dụng hỗ trợ y tế.
 
 ## Nhật ký theo tuần
 

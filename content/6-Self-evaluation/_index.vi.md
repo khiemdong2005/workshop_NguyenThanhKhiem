@@ -8,7 +8,7 @@ pre: " <b> 6. </b> "
 
 ### Tổng kết quá trình thực tập
 
-Tôi tham gia chương trình **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** tại Amazon Web Services Việt Nam từ **14/09/2026 đến 28/11/2026**. Trong 11 tuần, tôi học các kiến thức nền tảng về AWS và thực hành qua các bài lab. Tôi dần quen với cách đọc tài liệu kỹ thuật, sử dụng AWS Console và AWS CLI, rồi tự kiểm tra kết quả sau mỗi bài.
+Tôi tham gia chương trình **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** tại Amazon Web Services Việt Nam từ **14/09/2026 đến 30/11/2026**. Trong 11 tuần, tôi học các kiến thức nền tảng về AWS và thực hành qua các bài lab. Tôi dần quen với cách đọc tài liệu kỹ thuật, sử dụng AWS Console và AWS CLI, rồi tự kiểm tra kết quả sau mỗi bài.
 
 Tôi hoàn thành **3 bài blog chuyên môn** và tham gia **6 sự kiện** của chương trình. Viết blog giúp tôi tập giải thích nội dung kỹ thuật bằng lời của mình. Những buổi chia sẻ cũng cho tôi dịp nghe cách người khác đặt câu hỏi và tiếp cận vấn đề.
 

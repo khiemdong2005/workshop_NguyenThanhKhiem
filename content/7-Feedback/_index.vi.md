@@ -8,7 +8,7 @@ pre: " <b> 7. </b> "
 
 ### 1. Cảm nhận về chương trình thực tập FCAJ
 
-Tham gia chương trình **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** từ **14/09/2026** đến **28/11/2026** giúp tôi nhìn rõ hơn cách một ứng dụng AI đi từ bản phác thảo ban đầu đến khi chạy thật trên hạ tầng AWS.
+Tham gia chương trình **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** từ **14/09/2026** đến **30/11/2026** giúp tôi nhìn rõ hơn cách một ứng dụng AI đi từ bản phác thảo ban đầu đến khi chạy thật trên hạ tầng AWS.
 
 **1. Môi trường làm việc**
 
@@ -69,4 +69,4 @@ Thực tập sinh được linh hoạt sắp xếp và chọn thời gian lên v
 * **Bạn có muốn tiếp tục chương trình này trong tương lai?**
   Có. Nếu có cơ hội, tôi muốn tiếp tục tham gia các hoạt động cộng đồng của FCAJ hoặc quay lại chia sẻ kinh nghiệm làm dự án với các bạn thực tập sinh khóa sau.
 * **Góp ý khác (tự do chia sẻ):**
-  Cảm ơn các anh chị mentor, đội ngũ điều phối chương trình tại AWS Việt Nam và các thành viên trong nhóm đã hỗ trợ, góp ý cho tôi trong suốt 11 tuần thực tập từ **14/09/2026** đến **28/11/2026**.
+  Cảm ơn các anh chị mentor, đội ngũ điều phối chương trình tại AWS Việt Nam và các thành viên trong nhóm đã hỗ trợ, góp ý cho tôi trong suốt 11 tuần thực tập từ **14/09/2026** đến **30/11/2026**.

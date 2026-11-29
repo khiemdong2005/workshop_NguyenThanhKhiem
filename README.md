@@ -1,6 +1,6 @@
 # Báo cáo Thực tập & AWS Workshop — Nguyễn Thành Khiêm
 
-Trang báo cáo tổng kết kỳ thực tập **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** tại **Công ty TNHH Amazon Web Services Viet Nam** (`14/09/2026 – 28/11/2026`), được xây dựng bằng **Hugo** (`hugo-theme-learn`) với nội dung song ngữ **Tiếng Việt / English** và tự động deploy lên **GitHub Pages**.
+Trang báo cáo tổng kết kỳ thực tập **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** tại **Công ty TNHH Amazon Web Services Viet Nam** (`14/09/2026 – 30/11/2026`), được xây dựng bằng **Hugo** (`hugo-theme-learn`) với nội dung song ngữ **Tiếng Việt / English** và tự động deploy lên **GitHub Pages**.
 
 ## Thông tin sinh viên
 
@@ -23,7 +23,7 @@ Trang báo cáo tổng kết kỳ thực tập **Workforce Bootcamp - First Clou
 
 | Mục | Thư mục | Tóm tắt nội dung |
 | --- | --- | --- |
-| **1. Nhật ký công việc** | `content/1-Worklog/` | Ghi chép chi tiết quá trình học AWS, làm lab và phát triển dự án qua **11 tuần** (`14/09/2026 – 28/11/2026`). |
+| **1. Nhật ký công việc** | `content/1-Worklog/` | Ghi chép chi tiết quá trình học AWS, làm lab và phát triển dự án qua **11 tuần** (`14/09/2026 – 30/11/2026`). |
 | **2. Đề xuất dự án** | `content/2-Proposal/` | Đề xuất **MediMind Clinical AI** trên kiến trúc **AWS VPC 3 tầng Multi-AZ** (`ap-southeast-1`), lộ trình 12 tuần, ngân sách & rủi ro. |
 | **3. Các bài Blog đã đăng** | `content/3-BlogsPosted/` | 3 bài tìm hiểu dịch vụ AWS: **Amazon Comprehend Medical**, **Amazon Transcribe Medical** và **Amazon Bedrock Evaluations**. |
 | **4. Sự kiện đã tham gia** | `content/4-EventParticipated/` | Ghi nhận **6 sự kiện** cộng đồng FCAJ / AWS (nội dung tiếp thu, bài học áp dụng và ảnh tham gia). |

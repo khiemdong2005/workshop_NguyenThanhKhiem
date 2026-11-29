@@ -8,7 +8,7 @@ pre: " <b> 7. </b> "
 
 ### 1. Impressions of the FCAJ Internship Program
 
-Joining the **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** program from **14/09/2026** to **28/11/2026** gave me a clear view of how an AI application goes from an initial outline to running live on AWS.
+Joining the **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** program from **14/09/2026** to **30/11/2026** gave me a clear view of how an AI application goes from an initial outline to running live on AWS.
 
 **1. Working Environment**
 
@@ -69,4 +69,4 @@ Interns had the flexibility to choose when to come into the office once ready, a
 * **Would you like to continue with this program in the future?**
   Yes. If given the chance, I would like to stay involved with the FCAJ community or come back to share project lessons with future cohorts.
 * **Other comments (feel free to share):**
-  Thank you to all the mentors, program coordinators at AWS Vietnam, and my teammates for supporting and guiding me throughout the 11-week internship from **14/09/2026** to **28/11/2026**.
+  Thank you to all the mentors, program coordinators at AWS Vietnam, and my teammates for supporting and guiding me throughout the 11-week internship from **14/09/2026** to **30/11/2026**.
