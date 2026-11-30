@@ -7,7 +7,7 @@ Trang báo cáo tổng kết kỳ thực tập **Workforce Bootcamp - First Clou
 - **Họ và tên:** Nguyễn Thành Khiêm
 - **MSSV:** `SE190060`
 - **Trường:** Đại học FPT — **Ngành:** Trí tuệ nhân tạo
-- **Nhóm / Lớp:** `CBT_TEAM`
+- **Lớp:** `FCAJ - FPT - Season 4` — **Nhóm:** `CBT_TEAM`
 - **Đơn vị thực tập:** Công ty TNHH Amazon Web Services Viet Nam
 
 ## Liên kết nhanh
